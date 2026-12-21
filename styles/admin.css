@@ -1,0 +1,320 @@
+.admin {
+  min-height: 100vh;
+  background: #0c1017;
+  color: #eef3fa;
+  --accent: #94bbff;
+  --line: #293245;
+}
+.admin h1 {
+  font-size: clamp(34px, 4vw, 52px);
+  letter-spacing: -0.05em;
+  margin: 30px 0;
+}
+.admin h3 {
+  font-size: 21px;
+  letter-spacing: -0.025em;
+}
+.admin a {
+  color: #9fbfff;
+}
+.admin .logo {
+  color: white;
+}
+.admin button {
+  font-size: 14px;
+  padding: 9px 16px;
+  border-radius: 8px;
+}
+.admin button.primary {
+  background: #a5c6ff;
+  color: #0b1831;
+}
+.admin .warn,
+.admin [role='alert'] {
+  color: #ffaaa9;
+}
+.admin [role='status'] {
+  color: #76e5ba;
+}
+.admin small {
+  color: #a4afc6;
+  font-size: 13px;
+}
+.auth {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 0, #182d50, transparent 70%);
+}
+.auth form {
+  width: min(430px, 90%);
+  padding: 36px;
+}
+.auth h1 {
+  font-size: 34px;
+}
+.desk {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+.desk aside {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+  border-right: 1px solid var(--line);
+  background: #10151f;
+  padding: 20px 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0 10px 20px;
+}
+.tabs {
+  display: grid;
+  gap: 3px;
+  margin-bottom: 24px;
+}
+.tabs button {
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  color: #c5cfdf;
+  background: none;
+  text-align: left;
+  white-space: nowrap;
+}
+.tabs span {
+  font-size: 12px;
+  color: #8799b5;
+}
+.tabs button:hover,
+.tabs button[aria-pressed='true'] {
+  background: #213552;
+  color: #c4dbff;
+}
+.desk main {
+  width: min(100%, 1220px);
+  margin: 0 auto;
+  padding: 36px 5% 90px;
+}
+.panel,
+.stats button,
+.record {
+  padding: 24px;
+  background: #131b27;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.panel {
+  margin: 16px 0;
+}
+.panel .actions {
+  margin-top: 16px;
+}
+.stats,
+.panels,
+.formgrid,
+.media {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.stats button {
+  display: grid;
+  justify-content: start;
+  text-align: left;
+  color: #becbe1;
+}
+.stats button:hover {
+  border-color: var(--accent);
+}
+.stats strong {
+  font-size: 34px;
+  color: white;
+  line-height: 1.15;
+}
+.panels,
+.formgrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bars {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 6px;
+  margin-top: 26px;
+}
+.bars div {
+  flex: 1;
+  text-align: center;
+}
+.bars i {
+  display: block;
+  background: #85abff;
+  border-radius: 5px;
+  margin: 7px 0;
+}
+.bars small {
+  font-size: 11px;
+}
+.admin .mini {
+  display: grid;
+  text-align: left;
+  justify-content: start;
+  width: 100%;
+  margin-top: 10px;
+}
+.controls {
+  margin: 24px 0;
+}
+.controls input {
+  max-width: 360px;
+  margin: 0;
+}
+.record {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 20px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+.record small {
+  display: block;
+}
+.record button {
+  padding: 6px 11px;
+}
+.record .actions {
+  gap: 6px;
+}
+.editor .between {
+  margin-bottom: 20px;
+}
+.editor .wide {
+  grid-column: 1/-1;
+}
+.editor input,
+.editor textarea,
+.editor select {
+  margin-bottom: 5px;
+}
+.editor input[type='checkbox'] {
+  width: auto;
+  display: inline;
+  margin-top: 20px;
+}
+.editor input[type='color'] {
+  height: 54px;
+  padding: 5px;
+}
+.thumbs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.thumbs img {
+  height: 56px;
+  width: 65px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.media {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.media img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.geo {
+  padding: 14px;
+  background: #102a31;
+  border-radius: 10px;
+}
+@media (max-width: 1050px) {
+  .stats,
+  .panels {
+    grid-template-columns: 1fr 1fr;
+  }
+  .panels {
+    grid-template-columns: 1fr;
+  }
+  .panels .panel {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 800px) {
+  .desk {
+    display: block;
+  }
+  .desk aside {
+    position: static;
+    height: auto;
+  }
+  .brand {
+    margin: 0;
+  }
+  .tabs {
+    display: flex;
+    overflow: auto;
+    margin: 10px 0;
+  }
+  .desk main {
+    padding: 20px 4% 70px;
+  }
+  .desk aside > button {
+    position: absolute;
+    right: 15px;
+    top: 26px;
+  }
+  .formgrid {
+    grid-template-columns: 1fr;
+  }
+  .panel,
+  .record,
+  .stats button {
+    padding: 16px;
+  }
+  .admin .actions {
+    gap: 6px;
+  }
+  .controls input {
+    flex: 1;
+    min-width: 160px;
+  }
+  .admin input,
+  .admin textarea {
+    font-size: 16px;
+  }
+  .auth form {
+    padding: 25px;
+  }
+}
+.breakdown {
+  margin-top: 14px;
+}
+.breakdown div + div {
+  height: 4px;
+  background: #89afff;
+  border-radius: 5px;
+  margin-top: 6px;
+}
+.breakdown b {
+  font-size: 14px;
+}
+.admin input[type='file'] {
+  max-width: 100%;
+}
+.formgrid > div {
+  min-width: 0;
+}
