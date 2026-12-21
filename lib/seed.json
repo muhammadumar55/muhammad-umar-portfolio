@@ -1,0 +1,1012 @@
+{
+  "settings": [
+    {
+      "title": "Muhammad Umar",
+      "role": "Full Stack Developer & Linux Administrator",
+      "seoTitle": "Muhammad Umar | Full Stack Developer & Linux Administrator",
+      "description": "Get a site back online, fix a failing checkout or turn manual orders into a working web app. See Muhammad Umar’s client work and discuss your project.",
+      "image": "/assets/1.jpeg",
+      "resume": "/assets/resume.pdf",
+      "accent": "#7399ff",
+      "footer": "Muhammad Umar",
+      "icon": "/favicon.svg",
+      "id": "settings-0"
+    }
+  ],
+  "hero": [
+    {
+      "title": "I can help you",
+      "phrases": "restore your site.\nfix checkout.\nlaunch a store.\ncut manual work.",
+      "description": "I build online stores and automate the work after checkout, from invoices to follow-up emails. When a checkout fails or a site goes down, I check both the website and the server and test the fix as a customer.",
+      "image": "/assets/orbit.png",
+      "status": "Available for work",
+      "button": "Tell me what you need",
+      "url": "/#contact",
+      "secondary": "See my work",
+      "proof": "Busuyi Guitar · 158 tables imported, 335+ videos converted",
+      "link": "/work/legacy-server-recovery/",
+      "id": "hero-0"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Server recovery",
+      "heading": "Bring older sites back online",
+      "description": "I isolate incompatible software and restore databases and media so you can keep using the systems your team knows.",
+      "tools": "Linux, Docker, Nginx, MySQL, FFmpeg",
+      "url": "/work/legacy-server-recovery/",
+      "button": "Busuyi Guitar",
+      "id": "skills-0"
+    },
+    {
+      "title": "Online stores",
+      "heading": "Turn product views into enquiries",
+      "description": "I build mobile catalogs where a buyer can compare models and ask about the exact product they’re viewing.",
+      "tools": "WordPress, WooCommerce, Elementor, PHP",
+      "url": "/work/fanvil-woocommerce-catalog/",
+      "button": "Fanvil.pk",
+      "id": "skills-1"
+    },
+    {
+      "title": "Business automation",
+      "heading": "Replace manual follow-ups",
+      "description": "I connect forms to calculations, personalized PDFs and email so your team can stop copying details between tools.",
+      "tools": "PHP, APIs, PDF generation, Sendlane",
+      "url": "/work/carnivoreplate-php/",
+      "button": "CarnivorePlate",
+      "id": "skills-2"
+    },
+    {
+      "title": "Custom applications",
+      "heading": "Keep work moving offline",
+      "description": "I build forms that save notes and photos on the device, even when a field team loses its internet connection.",
+      "tools": "JavaScript, IndexedDB, Dexie.js",
+      "url": "/work/field-gatherer/",
+      "button": "Field Gatherer",
+      "id": "skills-3"
+    }
+  ],
+  "work": [
+    {
+      "title": "Busuyi Guitar",
+      "description": "Recovered legacy PHP sites and a video library from a retired server.",
+      "category": "Linux & DevOps",
+      "slug": "legacy-server-recovery",
+      "body": "The sites relied on software that could no longer run on a standard hosting setup. I recovered the files from a CentOS disk and isolated the older PHP runtime in Docker on Ubuntu.\n\nI imported 158 database tables and converted more than 335 videos to MP4 with FFmpeg. I also updated the layouts for WAO Guitars, Praise Tube and Sleek Guitars while retaining their existing workflows.",
+      "gallery": "/assets/1.jpeg",
+      "links": "",
+      "id": "work-0"
+    },
+    {
+      "title": "Fanvil.pk",
+      "description": "Buyers can compare telecom equipment on a phone and enquire about a specific model.",
+      "category": "WordPress",
+      "slug": "fanvil-woocommerce-catalog",
+      "body": "Buyers needed to compare equipment on mobile and ask about a specific model. I used WooCommerce for product data, Elementor for responsive layouts and Contact Form 7 for enquiries.\n\nThe buyer highlighted the responsive design, catalog setup and quality checks in their Kwork review.",
+      "gallery": "/assets/5.jpeg",
+      "links": "",
+      "id": "work-1"
+    },
+    {
+      "title": "CarnivorePlate",
+      "description": "A 14-question quiz that turns food preferences into a personalized PDF meal plan.",
+      "category": "Web apps",
+      "slug": "carnivoreplate-php",
+      "body": "I connected a 14-question intake flow to PHP logic that processes responses and calculates BMI. The flow captures an email address and generates a PDF plan.\n\nI integrated Sendlane for follow-up emails and connected the purchase journey to ClickBank.",
+      "gallery": "/assets/40.png\n/assets/40-1.png\n/assets/40-2.png\n/assets/40-3.png\n/assets/40-4.png",
+      "links": "",
+      "id": "work-2"
+    },
+    {
+      "title": "SealCargo",
+      "description": "A sourcing tool for comparing suppliers, costs and product risks.",
+      "category": "Web apps",
+      "slug": "sealcargo",
+      "body": "I built React screens for product qualification, supplier results, cost breakdowns and risk review. The Node.js backend uses Express routes for supplier requests, AI and email.\n\nThe interface breaks sourcing into individual decisions so users can review costs and risks before reaching the final report.",
+      "gallery": "/assets/22.jpeg",
+      "links": "https://github.com/muhammadumar55/sealcargo_frontend\nhttps://github.com/muhammadumar55/sealcargo_backend",
+      "id": "work-3"
+    },
+    {
+      "title": "Field Gatherer",
+      "description": "An offline-first app for capturing software requirements on site.",
+      "category": "Web apps",
+      "slug": "field-gatherer",
+      "body": "I used IndexedDB and Dexie.js to store form entries and attachments on the device. After the first load the app can work offline.\n\nAutosave, photo capture and requirement filters help teams keep field notes organized.",
+      "gallery": "/assets/16.jpeg",
+      "links": "https://github.com/muhammadumar55/requirements-gathering-app",
+      "id": "work-4"
+    },
+    {
+      "title": "Online store and order history",
+      "description": "Customers can find products, manage a cart and revisit orders. Staff manage the catalog separately.",
+      "category": "Web apps",
+      "slug": "laravel-react-store",
+      "body": "The storefront covers product discovery, cart management and order history. Laravel Sanctum protects customer orders and separates admin product management.",
+      "gallery": "/assets/21.jpeg",
+      "links": "https://github.com/muhammadumar55/ecommerce-frontend-reactjs\nhttps://github.com/muhammadumar55/ecommerce-backend-laravel",
+      "id": "work-5"
+    },
+    {
+      "title": "Endurize",
+      "description": "Moved a fitness portal from Leaseweb to Bluehost and connected GitHub deployments after diagnosing server issues.",
+      "category": "Linux & DevOps",
+      "slug": "endurize",
+      "body": "",
+      "gallery": "/assets/3.jpeg",
+      "links": "",
+      "id": "work-6"
+    },
+    {
+      "title": "CakeCastle-PK",
+      "description": "A custom cake ordering experience for a bakery startup.",
+      "category": "Web apps",
+      "slug": "cakecastle",
+      "body": "The HTML, CSS and JavaScript interface updates order totals as visitors change cake weight, then collects order details.",
+      "gallery": "/assets/43.png\n/assets/43-1.png\n/assets/43-2.png\n/assets/43-3.png",
+      "links": "https://github.com/muhammadumar55/cakecastle",
+      "id": "work-7"
+    },
+    {
+      "title": "Punjab E-Buses Routes",
+      "description": "React project introducing a route guide for electric bus users in Punjab.",
+      "category": "Web apps",
+      "slug": "punjab-e-buses-routes",
+      "body": "",
+      "gallery": "/assets/23.jpeg",
+      "links": "https://github.com/muhammadumar55/punjab-electric-bus-routes",
+      "id": "work-8"
+    },
+    {
+      "title": "Linux systems foundations",
+      "description": "A lab covering binary representation, data transmission and Linux command-line text processing.",
+      "category": "Labs",
+      "slug": "linux-systems-foundations",
+      "body": "",
+      "gallery": "/assets/2.jpeg",
+      "links": "",
+      "id": "work-9"
+    },
+    {
+      "title": "WooCommerce pricing repair",
+      "description": "Traced PHP warnings and checked quantity thresholds and tiered pricing through the cart.",
+      "category": "WordPress",
+      "slug": "woocommerce-pricing-repair",
+      "body": "",
+      "gallery": "/assets/6.jpeg",
+      "links": "",
+      "id": "work-10"
+    },
+    {
+      "title": "Wi-Fi HaLow",
+      "description": "Resolved Xubuntu driver and firmware issues with Morse Micro hardware.",
+      "category": "Linux & DevOps",
+      "slug": "wi-fi-halow",
+      "body": "",
+      "gallery": "/assets/9.jpeg",
+      "links": "",
+      "id": "work-11"
+    },
+    {
+      "title": "Squid forensics lab",
+      "description": "Matched proxy logs to cached objects and recovered a PDF in a controlled lab.",
+      "category": "Labs",
+      "slug": "squid-forensics-lab",
+      "body": "",
+      "gallery": "/assets/10.jpeg",
+      "links": "",
+      "id": "work-12"
+    },
+    {
+      "title": "OpenVPN",
+      "description": "Investigated firewall routing and performance issues affecting VPN connections.",
+      "category": "Linux & DevOps",
+      "slug": "openvpn",
+      "body": "",
+      "gallery": "/assets/13.jpeg",
+      "links": "",
+      "id": "work-13"
+    },
+    {
+      "title": "WooCommerce performance",
+      "description": "Investigated checkout delays.",
+      "category": "WordPress",
+      "slug": "woocommerce-performance",
+      "body": "",
+      "gallery": "/assets/14.jpeg",
+      "links": "",
+      "id": "work-14"
+    },
+    {
+      "title": "Ubuntu desktop recovery",
+      "description": "Diagnosed high CPU usage and restored desktop responsiveness.",
+      "category": "Linux & DevOps",
+      "slug": "ubuntu-desktop-recovery",
+      "body": "",
+      "gallery": "/assets/17.jpeg",
+      "links": "",
+      "id": "work-15"
+    },
+    {
+      "title": "Unity camera tools",
+      "description": "Built C# camera and movement controls using MelonLoader.",
+      "category": "Labs",
+      "slug": "unity-camera-tools",
+      "body": "",
+      "gallery": "/assets/18.jpeg",
+      "links": "",
+      "id": "work-16"
+    },
+    {
+      "title": "WireGuard and Omada",
+      "description": "Connected an Omada router to a remote WireGuard server.",
+      "category": "Linux & DevOps",
+      "slug": "wireguard-and-omada",
+      "body": "",
+      "gallery": "/assets/19.jpeg",
+      "links": "",
+      "id": "work-17"
+    },
+    {
+      "title": "PayMoney × PlayTube",
+      "description": "Diagnosed a failed payment integration between a video platform and payment processor.",
+      "category": "Web apps",
+      "slug": "paymoney-playtube",
+      "body": "",
+      "gallery": "/assets/20.jpeg",
+      "links": "",
+      "id": "work-18"
+    },
+    {
+      "title": "AlishaHijabOutfit",
+      "description": "WordPress fashion site.",
+      "category": "WordPress",
+      "slug": "alishahijaboutfit",
+      "body": "",
+      "gallery": "/assets/24.jpeg",
+      "links": "",
+      "id": "work-19"
+    },
+    {
+      "title": "TeamLine",
+      "description": "PHP application for tennis club management.",
+      "category": "Web apps",
+      "slug": "teamline",
+      "body": "",
+      "gallery": "/assets/25.jpeg",
+      "links": "",
+      "id": "work-20"
+    },
+    {
+      "title": "WordPress DNS repair",
+      "description": "Resolved subdomain routing and conflicting redirects on a Hetzner server.",
+      "category": "WordPress",
+      "slug": "wordpress-dns-repair",
+      "body": "",
+      "gallery": "/assets/26.jpeg",
+      "links": "",
+      "id": "work-21"
+    },
+    {
+      "title": "RTR Sells Homes",
+      "description": "WordPress real estate site with hosting and domain migration work.",
+      "category": "WordPress",
+      "slug": "rtr-sells-homes",
+      "body": "",
+      "gallery": "/assets/28.jpeg",
+      "links": "",
+      "id": "work-22"
+    },
+    {
+      "title": "Lucy Movers",
+      "description": "WordPress site for a moving business.",
+      "category": "WordPress",
+      "slug": "lucy-movers",
+      "body": "",
+      "gallery": "/assets/31.jpeg",
+      "links": "",
+      "id": "work-23"
+    },
+    {
+      "title": "Take Dubai Junk Removal",
+      "description": "WordPress service website for a Dubai junk removal provider.",
+      "category": "WordPress",
+      "slug": "take-dubai-junk-removal",
+      "body": "",
+      "gallery": "/assets/32.jpeg",
+      "links": "",
+      "id": "work-24"
+    },
+    {
+      "title": "Ubuntu dedicated server",
+      "description": "Documented a hardening architecture for Ubuntu 24.04.",
+      "category": "Linux & DevOps",
+      "slug": "ubuntu-dedicated-server",
+      "body": "",
+      "gallery": "/assets/33.jpeg",
+      "links": "",
+      "id": "work-25"
+    },
+    {
+      "title": "SoftNexus Technologies",
+      "description": "Adapted an Envato template kit with Elementor and configured outgoing mail for a software company.",
+      "category": "WordPress",
+      "slug": "softnexus-technologies",
+      "body": "",
+      "gallery": "/assets/35.png\n/assets/35-1.png\n/assets/35-2.png\n/assets/35-3.png",
+      "links": "",
+      "id": "work-26"
+    },
+    {
+      "title": "EarthHired",
+      "description": "Built a WordPress platform for creative freelancers.",
+      "category": "WordPress",
+      "slug": "earthhired",
+      "body": "",
+      "gallery": "/assets/36.png\n/assets/36-1.png\n/assets/36-2.png\n/assets/36-3.png",
+      "links": "",
+      "id": "work-27"
+    },
+    {
+      "title": "Fortivec",
+      "description": "Customized and launched a construction engineering company website.",
+      "category": "WordPress",
+      "slug": "fortivec",
+      "body": "",
+      "gallery": "/assets/37.png\n/assets/37-1.png\n/assets/37-2.png",
+      "links": "",
+      "id": "work-28"
+    },
+    {
+      "title": "KynderHive",
+      "description": "Created a WordPress website for healthcare professionals.",
+      "category": "WordPress",
+      "slug": "kynderhive",
+      "body": "",
+      "gallery": "/assets/38.png\n/assets/38-1.png\n/assets/38-2.png\n/assets/38-3.png\n/assets/38-4.png",
+      "links": "",
+      "id": "work-29"
+    },
+    {
+      "title": "School attendance",
+      "description": "Developed a web-based attendance system in core PHP.",
+      "category": "Web apps",
+      "slug": "school-attendance",
+      "body": "",
+      "gallery": "/assets/39.png\n/assets/39-1.png\n/assets/39-2.png\n/assets/39-3.png\n/assets/39-4.png",
+      "links": "",
+      "id": "work-30"
+    },
+    {
+      "title": "EstateClosure",
+      "description": "Developed a WordPress site for legal services and digital products.",
+      "category": "WordPress",
+      "slug": "estateclosure",
+      "body": "",
+      "gallery": "/assets/41.png\n/assets/41-1.png\n/assets/41-2.png\n/assets/41-3.png\n/assets/41-4.png",
+      "links": "",
+      "id": "work-31"
+    },
+    {
+      "title": "Sudoku solver",
+      "description": "C++ programming project for solving Sudoku puzzles.",
+      "category": "Labs",
+      "slug": "sudoku-solver",
+      "body": "",
+      "gallery": "",
+      "links": "",
+      "id": "work-32"
+    },
+    {
+      "title": "Ubuntu cloud hardening",
+      "description": "Illustrated layered protection for a DigitalOcean server.",
+      "category": "Linux & DevOps",
+      "slug": "ubuntu-cloud-hardening",
+      "body": "",
+      "gallery": "/assets/44.jpeg",
+      "links": "",
+      "id": "work-33"
+    },
+    {
+      "title": "Self-hosted RMM",
+      "description": "Deployed a self-hosted remote monitoring and management system.",
+      "category": "Linux & DevOps",
+      "slug": "self-hosted-rmm",
+      "body": "",
+      "gallery": "/assets/45.jpeg",
+      "links": "",
+      "id": "work-34"
+    },
+    {
+      "title": "Home lab networking",
+      "description": "Combined firewall and host protections in a home lab.",
+      "category": "Labs",
+      "slug": "home-lab-networking",
+      "body": "",
+      "gallery": "/assets/46.jpeg",
+      "links": "",
+      "id": "work-35"
+    },
+    {
+      "title": "Hotel management",
+      "description": "Laravel management application for hospitality.",
+      "category": "Web apps",
+      "slug": "hotel-management",
+      "body": "",
+      "gallery": "/assets/47.jpeg",
+      "links": "",
+      "id": "work-36"
+    },
+    {
+      "title": "Kali VM on Apple Silicon",
+      "description": "Diagnosed an architecture mismatch and boot problems in UTM/QEMU on an M2 Mac.",
+      "category": "Linux & DevOps",
+      "slug": "kali-vm-on-apple-silicon",
+      "body": "",
+      "gallery": "/assets/48.jpeg",
+      "links": "",
+      "id": "work-37"
+    },
+    {
+      "title": "Momos Hub",
+      "description": "Customized a restaurant website for an Asian fast-food menu using WordPress and WooCommerce.",
+      "category": "WordPress",
+      "slug": "momos-hub",
+      "body": "",
+      "gallery": "/assets/49.png",
+      "links": "",
+      "id": "work-38"
+    },
+    {
+      "title": "Detail Your Ride",
+      "description": "WordPress website for automotive detailing.",
+      "category": "WordPress",
+      "slug": "detail-your-ride",
+      "body": "",
+      "gallery": "/assets/50.jpeg",
+      "links": "",
+      "id": "work-39"
+    },
+    {
+      "title": "Sara’s Collection",
+      "description": "Built a responsive WooCommerce fashion storefront.",
+      "category": "WordPress",
+      "slug": "sara-s-collection",
+      "body": "",
+      "gallery": "/assets/51.png\n/assets/51-1.png",
+      "links": "",
+      "id": "work-40"
+    },
+    {
+      "title": "Brydan Woods",
+      "description": "Developed a WordPress site for a construction company.",
+      "category": "WordPress",
+      "slug": "brydan-woods",
+      "body": "",
+      "gallery": "/assets/52.png\n/assets/52-1.png",
+      "links": "",
+      "id": "work-41"
+    },
+    {
+      "title": "Corniche Watches",
+      "description": "Built an e-commerce site for a luxury watch brand.",
+      "category": "WordPress",
+      "slug": "corniche-watches",
+      "body": "",
+      "gallery": "/assets/53.png\n/assets/53-1.png",
+      "links": "",
+      "id": "work-42"
+    },
+    {
+      "title": "Legacy site redesign",
+      "description": "Updated Praise Tube, Sleek Guitars and WAO Guitars with responsive Tailwind templates while preserving existing PHP and database workflows.",
+      "category": "WordPress",
+      "slug": "legacy-site-redesign",
+      "body": "",
+      "gallery": "/assets/4.jpeg",
+      "links": "",
+      "id": "work-43"
+    },
+    {
+      "title": "Business email migration",
+      "description": "Moved mailboxes to Zoho, configured email authentication and connected listmonk to Amazon SES and SNS.",
+      "category": "Linux & DevOps",
+      "slug": "business-email-migration",
+      "body": "",
+      "gallery": "/assets/7.jpeg",
+      "links": "",
+      "id": "work-44"
+    },
+    {
+      "title": "Legacy media recovery",
+      "description": "Rebuilt an isolated PHP runtime, imported 158 database tables and converted over 335 FLV videos to MP4 using FFmpeg.",
+      "category": "Linux & DevOps",
+      "slug": "legacy-media-recovery",
+      "body": "",
+      "gallery": "/assets/8.jpeg",
+      "links": "",
+      "id": "work-45"
+    },
+    {
+      "title": "VPS to home lab",
+      "description": "Moved WordPress, PrestaShop and streaming workloads behind Cloudflare Tunnel.",
+      "category": "Linux & DevOps",
+      "slug": "vps-to-home-lab",
+      "body": "",
+      "gallery": "/assets/11.jpeg",
+      "links": "",
+      "id": "work-46"
+    },
+    {
+      "title": "VPS infrastructure migration",
+      "description": "Documented a hosting transition and server setup.",
+      "category": "Linux & DevOps",
+      "slug": "vps-infrastructure-migration",
+      "body": "",
+      "gallery": "/assets/12.jpeg",
+      "links": "",
+      "id": "work-47"
+    },
+    {
+      "title": "Basketball notifications",
+      "description": "Created Telegram alerts for live basketball events.",
+      "category": "Web apps",
+      "slug": "basketball-notifications",
+      "body": "",
+      "gallery": "/assets/15.jpeg",
+      "links": "",
+      "id": "work-48"
+    },
+    {
+      "title": "Debugging workflow",
+      "description": "A walkthrough of isolating errors and refactoring code.",
+      "category": "Web apps",
+      "slug": "debugging-workflow",
+      "body": "",
+      "gallery": "/assets/27.jpeg",
+      "links": "",
+      "id": "work-49"
+    },
+    {
+      "title": "Smart Solutions",
+      "description": "WordPress business website.",
+      "category": "WordPress",
+      "slug": "smart-solutions",
+      "body": "",
+      "gallery": "/assets/29.jpeg",
+      "links": "",
+      "id": "work-50"
+    },
+    {
+      "title": "Development to production",
+      "description": "Connected a local development workflow to a production environment.",
+      "category": "Linux & DevOps",
+      "slug": "development-to-production",
+      "body": "",
+      "gallery": "/assets/30.jpeg",
+      "links": "",
+      "id": "work-51"
+    },
+    {
+      "title": "Caticoin",
+      "description": "Laravel project.",
+      "category": "Web apps",
+      "slug": "caticoin",
+      "body": "",
+      "gallery": "/assets/34.jpeg",
+      "links": "",
+      "id": "work-52"
+    }
+  ],
+  "services": [
+    {
+      "title": "Custom web applications",
+      "description": "Still copying orders into spreadsheets? I build tools that take an order once, calculate totals and generate the documents your team needs.",
+      "slug": "laravel-react-development",
+      "body": "Which roles need access, what information each screen collects and what happens when a request fails. For a store, that means mapping the cart, order history and admin permissions before building the API.\n\nSend your key user flows, existing API documentation and a rough launch window.",
+      "related": "field-gatherer\nlaravel-react-store\nsealcargo\ncarnivoreplate-php",
+      "id": "services-0"
+    },
+    {
+      "title": "Storefronts and checkout fixes",
+      "description": "Customers dropping out at payment? I reproduce the problem on mobile and desktop, check the payment response and test that a successful order reaches your dashboard.",
+      "slug": "wordpress-woocommerce",
+      "body": "I start with the action your customer needs to take. A catalog may need a product-specific enquiry form. A retail store needs clear prices and a reliable checkout. I test the chosen flow across mobile and desktop.\n\nShare your store URL, product count and the steps where customers get stuck.",
+      "related": "fanvil-woocommerce-catalog\ncakecastle",
+      "id": "services-1"
+    },
+    {
+      "title": "Linux server recovery",
+      "description": "Site down after a server update? I check the logs, isolate the failing service and verify that customers can sign in, upload files and complete orders again.",
+      "slug": "linux-server-administration",
+      "body": "I review service health, resource usage and recent changes to isolate the problem. For legacy software, I look at runtime compatibility and how to separate older dependencies from other applications.\n\nTell me the operating system, affected services and symptoms. Keep passwords and access keys out of your message.",
+      "related": "legacy-server-recovery",
+      "id": "services-2"
+    },
+    {
+      "title": "Website migrations",
+      "description": "Changing hosts? I move the files, database and email, test the new setup before switching traffic and prepare a way back if something goes wrong.",
+      "slug": "website-migration",
+      "body": "I inventory files, databases, scheduled jobs, email and DNS records. We agree on a backup, a cutover window and a rollback plan. After the move I check critical actions such as orders, sign-ins and uploads.\n\nSend the current and target hosting platforms, approximate data size and downtime constraints.",
+      "related": "legacy-server-recovery\nfanvil-woocommerce-catalog",
+      "id": "services-3"
+    }
+  ],
+  "about": [
+    {
+      "title": "Why I test the last step",
+      "body": "I'm Muhammad Umar, a developer based in Dera Ghazi Khan, Pakistan. I work on both the website and the server it runs on. If your contact form says “sent” and your inbox is empty, I follow that message until I find where it stopped.\n\nLeading a three-person QA team taught me to test the details that matter to customers. Can they place an order? Can they upload a video? Can they get back to work after a migration?",
+      "milestones": "2023 – 2027 · Ghazi University | BS Information Technology, in progress\n2025 · Regional Plan 9 | Built CakeCastle-PK during incubation.\n2026 · ChargeShare Pakistan | Developing a residential EV charger sharing platform.",
+      "id": "about-0"
+    }
+  ],
+  "profiles": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/muhammadumar55",
+      "metric": "11 public repos",
+      "description": "Laravel, React and Node.js",
+      "id": "profiles-0"
+    },
+    {
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-umar-machrani55/",
+      "metric": "3,079 followers",
+      "description": "500+ connections · 50 projects",
+      "id": "profiles-1"
+    },
+    {
+      "title": "Fiverr",
+      "url": "https://www.fiverr.com/umarmachran1",
+      "metric": "5.0 / 5",
+      "description": "Level 1 seller · 20 reviews",
+      "id": "profiles-2"
+    },
+    {
+      "title": "Upwork",
+      "url": "https://www.upwork.com/freelancers/~01a21e696ca886ee3d",
+      "metric": "100% Job Success",
+      "description": "14 completed jobs",
+      "id": "profiles-3"
+    },
+    {
+      "title": "Kwork",
+      "url": "https://kwork.com/user/web_agency_55",
+      "metric": "4.65 / 5",
+      "description": "17 orders completed · 35% repeat orders",
+      "id": "profiles-4"
+    }
+  ],
+  "reviews": [
+    {
+      "title": "bassdude17",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Professionalism and patience",
+      "job": "",
+      "image": "/assets/client-bassdude17.jpeg",
+      "id": "reviews-0"
+    },
+    {
+      "title": "Nabeel H.",
+      "platform": "Upwork",
+      "score": "5",
+      "quote": "Muhammad Umar delivered a highly professional company website, meeting all requirements with precision. Their expertise and efficiency exceeded our expectations.",
+      "job": "",
+      "image": "",
+      "id": "reviews-1"
+    },
+    {
+      "title": "srao",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Exceptional WordPress and WooCommerce work by Web_Agency_55! They built our catalog website, fanvil. pk, from the ground up with a clean, modern layout matching our brand styling. Everything from the site structure and responsive design to the product catalog setup and QA was handled with great attention to detail. Smooth communication and reliable delivery on this custom offer—highly recommended for anyone looking for a skilled WordPress developer!",
+      "job": "",
+      "image": "/assets/client-srao.jpeg",
+      "id": "reviews-2"
+    },
+    {
+      "title": "rab973",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Good teacher",
+      "job": "",
+      "image": "",
+      "id": "reviews-3"
+    },
+    {
+      "title": "amalivie",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "He is awesome, very knowledgeable and delivers quality work. this is my 3rd work and I must say, I'm impressed and satisfied. thank you",
+      "job": "",
+      "image": "/assets/client-amalivie.jpeg",
+      "id": "reviews-4"
+    },
+    {
+      "title": "autoflow_pro",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "thank you for supporting in Server/Wordpress",
+      "job": "",
+      "image": "/assets/client-autoflow_pro.png",
+      "id": "reviews-5"
+    },
+    {
+      "title": "sebastian9522",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Umar is a top-notch Linux expert! He is super knowledgeable, efficient, and always ready to help resolve any system issue. Excellent communication throughout and an absolute pleasure to work with. Highly recommended for any Linux work!!!",
+      "job": "",
+      "image": "",
+      "id": "reviews-6"
+    },
+    {
+      "title": "sebastian9522",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "I had great and quick help from Umar with Linux Ubuntu. He explained everything very well and detailed and could answer all my question. I will definitely contact him again in the future and I recommend everyone to contact him :)))",
+      "job": "",
+      "image": "",
+      "id": "reviews-7"
+    },
+    {
+      "title": "amalivie",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Delivery time was spot on, and a good job done",
+      "job": "",
+      "image": "/assets/client-amalivie.jpeg",
+      "id": "reviews-8"
+    },
+    {
+      "title": "eric33333",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "excellent work, amazing attitude and impressive skill set... thank you!",
+      "job": "",
+      "image": "/assets/client-eric33333.jpeg",
+      "id": "reviews-9"
+    },
+    {
+      "title": "tommylee2015",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Seller knows VPN area, helped solved wireguard issue, always available to cooperate, goes above and beyond. Highly recommended.",
+      "job": "",
+      "image": "/assets/client-tommylee2015.jpeg",
+      "id": "reviews-10"
+    },
+    {
+      "title": "tommylee2015",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Did great job setting up VPN, I wish he could improve speed more as it is very slow.",
+      "job": "",
+      "image": "/assets/client-tommylee2015.jpeg",
+      "id": "reviews-11"
+    },
+    {
+      "title": "braddersjds",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "This developer is absolutely the best, he knows what he’s doing! Installed my server pretty fast and exactly how I wanted! I tried from another developer before him who couldn’t install what I wanted and wasted my time but Umar is highly experienced and is a professional in his field. Thanks buddy",
+      "job": "",
+      "image": "",
+      "id": "reviews-12"
+    },
+    {
+      "title": "damien4508",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Umar is very professional and a nice person to work with.He helped me virtual box running Ubuntu and explain to me how it works. I recommend him if you want to install virtual box on your laptop or computer.",
+      "job": "",
+      "image": "",
+      "id": "reviews-13"
+    },
+    {
+      "title": "damien4508",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Umar is very fast and he told me the RAM requirements for my system to run smoothly I highly recommend him",
+      "job": "",
+      "image": "",
+      "id": "reviews-14"
+    },
+    {
+      "title": "shawncdowney",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Was very professional and fixed my problem quickly. I would recommend to anyone and will use his services again. Thank you!!!!!",
+      "job": "",
+      "image": "",
+      "id": "reviews-15"
+    },
+    {
+      "title": "arthur345b",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "thanks for helping",
+      "job": "",
+      "image": "",
+      "id": "reviews-16"
+    },
+    {
+      "title": "isabella_ava03",
+      "platform": "Fiverr",
+      "score": "5",
+      "quote": "Excellent communication and quick delivery! He understood my Python requirement clearly and delivered a clean and working script. Will definitely work with him again!",
+      "job": "",
+      "image": "/assets/client-isabella_ava03.jpeg",
+      "id": "reviews-17"
+    },
+    {
+      "title": "SrbTiger",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "My opinion is divided because despite the fact that I put all my needs on paper, at the end of the day I didn't get a seo or many other things, because of the eventual phase 2, which was waited for 5 days without even starting, so I gave up on it. All in all, he is ok for this type of work, but not someone for future cooperation.",
+      "job": "",
+      "image": "/assets/client-SrbTiger.jpeg",
+      "id": "reviews-18"
+    },
+    {
+      "title": "25021601Gb",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "The developer did an outstanding job with the AI avatars! Despite the initial technical challenges with the Lip Sync, he took all the feedback seriously, worked through the revisions perfectly, and delivered a premium, high-quality result. The mouth movements match the audio flawlessly, the subtitles look great, and the overall style is very professional. Highly recommended for premium video projects!",
+      "job": "",
+      "image": "",
+      "id": "reviews-19"
+    },
+    {
+      "title": "Douli",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Good at work and dealing",
+      "job": "Website",
+      "image": "/assets/client-Douli.jpeg",
+      "id": "reviews-20"
+    },
+    {
+      "title": "Douli",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Good work m. umar",
+      "job": "WordPress fix",
+      "image": "/assets/client-Douli.jpeg",
+      "id": "reviews-21"
+    },
+    {
+      "title": "Douli",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Good work",
+      "job": "WordPress product page",
+      "image": "/assets/client-Douli.jpeg",
+      "id": "reviews-22"
+    },
+    {
+      "title": "adesolazion",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "This is an excellent delivery.  I recommend him for Kwork special awards. He is the reason why I love Kwork. He is intelligent,  hardworking,  trustworthy and above all dutiful to a fault",
+      "job": "Machine learning · Python",
+      "image": "",
+      "id": "reviews-23"
+    },
+    {
+      "title": "masters920",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Very good service ! !!",
+      "job": "WordPress website",
+      "image": "",
+      "id": "reviews-24"
+    },
+    {
+      "title": "adesolazion",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Big shoutout to Muhammad Umar! He crushed it on my machine learning project, adjusting the model to perfection! Expertise, problem-solving skills, and a great team player. Highly recommend!",
+      "job": "Frontend modifications",
+      "image": "",
+      "id": "reviews-25"
+    },
+    {
+      "title": "movses-martirosyan",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Great developer to work with, fast, responsive, and responsible for the work",
+      "job": "C++ server and client",
+      "image": "/assets/client-movses-martirosyan.jpeg",
+      "id": "reviews-26"
+    },
+    {
+      "title": "adesolazion",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "Muhammad Umar delivered outstanding work on my machine learning project. I handed him a complex model to refine, and he exceeded my expectations. His technical depth, clear communication, and timely delivery made the entire process smooth. He understood the requirements quickly, implemented the improvements professionally, and provided results that were far better than anticipated. Highly reliable, skilled, and committed to quality. I strongly recommend Muhammad Umar",
+      "job": "Full-stack development",
+      "image": "",
+      "id": "reviews-27"
+    },
+    {
+      "title": "movses-martirosyan",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "I had an excellent experience working with this developer. From the very beginning, communication was fast, clear, and professional. They understood my requirements perfectly and delivered everything even better than I expected.\n\nThe quality of work is outstanding — clean code, smart solutions, and great attention to detail. They were patient with my requests, fixed everything quickly, and made sure the final result worked flawlessly. […]",
+      "job": "C++ project · Excerpt",
+      "image": "/assets/client-movses-martirosyan.jpeg",
+      "id": "reviews-28"
+    },
+    {
+      "title": "stockscaner1m",
+      "platform": "Kwork",
+      "score": "0",
+      "quote": "the best worker ever he always answer in a short time and did above and beyond will 100% work with on more stuff with him",
+      "job": "Payment integration · Angular and Python",
+      "image": "",
+      "id": "reviews-29"
+    }
+  ],
+  "contact": [
+    {
+      "title": "Let’s talk",
+      "description": "Tell me what should happen and what happens today. I’ll reply with the next steps and what I need to estimate the work.",
+      "phone": "923486969703",
+      "button": "Send message",
+      "id": "contact-0"
+    }
+  ],
+  "sections": [
+    {
+      "key": "work",
+      "title": "Work",
+      "heading": "Problems I’ve solved",
+      "description": "",
+      "id": "sections-0"
+    },
+    {
+      "key": "services",
+      "title": "Services",
+      "heading": "What’s holding you up?",
+      "description": "",
+      "id": "sections-1"
+    },
+    {
+      "key": "skills",
+      "title": "Skills",
+      "heading": "Skills in practice",
+      "description": "",
+      "id": "sections-2"
+    },
+    {
+      "key": "about",
+      "title": "About",
+      "heading": "About me",
+      "description": "",
+      "id": "sections-3"
+    },
+    {
+      "key": "profiles",
+      "title": "Profiles",
+      "heading": "Across platforms",
+      "description": "Figures recorded in December 2026. Visit a profile for current details.",
+      "id": "sections-4"
+    },
+    {
+      "key": "reviews",
+      "title": "Reviews",
+      "heading": "Client reviews",
+      "description": "",
+      "id": "sections-5"
+    },
+    {
+      "key": "contact",
+      "title": "Contact",
+      "heading": "Contact me",
+      "description": "",
+      "id": "sections-6"
+    }
+  ]
+}
