@@ -1,7 +1,7 @@
-* {
+:where(html:not(:has(.classic))) * {
   box-sizing: border-box;
 }
-html {
+html:not(:has(.classic)) {
   scroll-behavior: smooth;
   scroll-padding-top: 75px;
   background: #07080b;
@@ -12,31 +12,31 @@ html {
   --accent: #7399ff;
   --line: #ffffff22;
 }
-body,
-h1,
-h2,
-h3,
-blockquote {
+:where(html:not(:has(.classic))) body,
+:where(html:not(:has(.classic))) h1,
+:where(html:not(:has(.classic))) h2,
+:where(html:not(:has(.classic))) h3,
+:where(html:not(:has(.classic))) blockquote {
   margin: 0;
 }
-a {
+:where(html:not(:has(.classic))) a {
   color: inherit;
   text-decoration: none;
 }
-a:hover,
-.logo b,
-em,
-.skill strong,
-.skill a,
-.detail a:not(.btn),
-.proof {
+:where(html:not(:has(.classic))) a:hover,
+:where(html:not(:has(.classic))) .logo b,
+:where(html:not(:has(.classic))) em,
+:where(html:not(:has(.classic))) .skill strong,
+:where(html:not(:has(.classic))) .skill a,
+:where(html:not(:has(.classic))) .detail a:not(.btn),
+:where(html:not(:has(.classic))) .proof {
   color: var(--accent);
 }
-button,
-input,
-textarea,
-select,
-.btn {
+:where(html:not(:has(.classic))) button,
+:where(html:not(:has(.classic))) input,
+:where(html:not(:has(.classic))) textarea,
+:where(html:not(:has(.classic))) select,
+:where(html:not(:has(.classic))) .btn {
   font: inherit;
   color: inherit;
   border: 1px solid #343946;
@@ -44,8 +44,8 @@ select,
   background: #10131a;
   padding: 13px 16px;
 }
-button,
-.btn {
+:where(html:not(:has(.classic))) button,
+:where(html:not(:has(.classic))) .btn {
   font-size: 14px;
   cursor: pointer;
   border-radius: 32px;
@@ -56,67 +56,67 @@ button,
   padding: 12px 21px;
   transition: 0.2s;
 }
-button:hover,
-.btn:hover,
-button[aria-pressed='true'] {
+:where(html:not(:has(.classic))) button:hover,
+:where(html:not(:has(.classic))) .btn:hover,
+:where(html:not(:has(.classic))) button[aria-pressed="true"] {
   border-color: var(--accent);
   color: white;
   background: #1a2a52;
 }
-.primary,
-nav a:last-child {
+:where(html:not(:has(.classic))) .primary,
+:where(html:not(:has(.classic))) nav a:last-child {
   background: var(--accent);
   color: #070913;
   border: 0;
   font-weight: 600;
 }
-button:disabled {
+:where(html:not(:has(.classic))) button:disabled {
   opacity: 0.55;
   cursor: wait;
 }
-input,
-textarea,
-select {
+:where(html:not(:has(.classic))) input,
+:where(html:not(:has(.classic))) textarea,
+:where(html:not(:has(.classic))) select {
   display: block;
   width: 100%;
   margin: 7px 0 18px;
 }
-textarea {
+:where(html:not(:has(.classic))) textarea {
   resize: vertical;
 }
-label,
-small {
+:where(html:not(:has(.classic))) label,
+:where(html:not(:has(.classic))) small {
   font-size: 14px;
   color: #bec5d4;
 }
-p {
+:where(html:not(:has(.classic))) p {
   color: #b0b8c8;
   white-space: pre-line;
   overflow-wrap: anywhere;
 }
-img {
+:where(html:not(:has(.classic))) img {
   max-width: 100%;
   display: block;
 }
-.wrap {
+:where(html:not(:has(.classic))) .wrap {
   width: min(87%, 1300px);
   margin: auto;
 }
-.between,
-.actions,
-nav,
-.networks,
-.by {
+:where(html:not(:has(.classic))) .between,
+:where(html:not(:has(.classic))) .actions,
+:where(html:not(:has(.classic))) nav,
+:where(html:not(:has(.classic))) .networks,
+:where(html:not(:has(.classic))) .by {
   display: flex;
   align-items: center;
   gap: 14px;
   flex-wrap: wrap;
 }
-.between,
-.networks {
+:where(html:not(:has(.classic))) .between,
+:where(html:not(:has(.classic))) .networks {
   justify-content: space-between;
 }
-header {
+:where(html:not(:has(.classic))) header {
   position: sticky;
   top: 0;
   z-index: 5;
@@ -124,30 +124,30 @@ header {
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
 }
-header .wrap {
+:where(html:not(:has(.classic))) header .wrap {
   height: 76px;
 }
-.logo {
+:where(html:not(:has(.classic))) .logo {
   font-size: 31px;
   letter-spacing: -0.09em;
   font-weight: 800;
 }
-.logo b {
+:where(html:not(:has(.classic))) .logo b {
   font-size: 38px;
 }
-nav {
+:where(html:not(:has(.classic))) nav {
   gap: clamp(16px, 2.6vw, 48px);
   font-size: 15px;
   color: #c8ccda;
 }
-nav a:last-child {
+:where(html:not(:has(.classic))) nav a:last-child {
   padding: 10px 25px;
   border-radius: 30px;
 }
-.menu {
+:where(html:not(:has(.classic))) .menu {
   display: none;
 }
-.hero {
+:where(html:not(:has(.classic))) .hero {
   min-height: clamp(620px, 77vh, 880px);
   display: grid;
   grid-template-columns: 56% 44%;
@@ -155,29 +155,29 @@ nav a:last-child {
   padding: 64px 0;
   position: relative;
 }
-.site {
+:where(html:not(:has(.classic))) .site {
   overflow: clip;
 }
-.intro {
+:where(html:not(:has(.classic))) .intro {
   z-index: 1;
 }
-.orbit {
+:where(html:not(:has(.classic))) .orbit {
   width: 116%;
   max-width: none;
   mask-image: radial-gradient(ellipse, black 50%, transparent 73%);
   animation: float 10s ease-in-out infinite;
 }
-.eyebrow {
+:where(html:not(:has(.classic))) .eyebrow {
   font: 600 12px/1.6 monospace;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
 }
-.intro .eyebrow {
+:where(html:not(:has(.classic))) .intro .eyebrow {
   color: #c5ccda;
   letter-spacing: 0.035em;
 }
-.eyebrow i {
+:where(html:not(:has(.classic))) .eyebrow i {
   display: inline-block;
   width: 8px;
   height: 8px;
@@ -186,78 +186,78 @@ nav a:last-child {
   box-shadow: 0 0 15px #50ffb5;
   margin-right: 10px;
 }
-h1,
-h2 {
+:where(html:not(:has(.classic))) h1,
+:where(html:not(:has(.classic))) h2 {
   letter-spacing: -0.066em;
   line-height: 1.04;
   font-size: clamp(42px, 5.65vw, 86px);
   margin: 22px 0;
 }
-em {
+:where(html:not(:has(.classic))) em {
   display: inline-block;
   font-style: normal;
   animation: up 0.55s both;
 }
-.intro strong {
+:where(html:not(:has(.classic))) .intro strong {
   font-size: clamp(16px, 1.5vw, 22px);
   letter-spacing: -0.025em;
 }
-.intro p {
+:where(html:not(:has(.classic))) .intro p {
   font-size: 18px;
   max-width: 510px;
   line-height: 1.65;
   margin: 19px 0 30px;
 }
-.proof {
+:where(html:not(:has(.classic))) .proof {
   font-size: 14px;
   display: inline-block;
   margin-top: 22px;
 }
-.networks {
+:where(html:not(:has(.classic))) .networks {
   padding: 32px 0;
   border-block: 1px solid var(--line);
   font-weight: bold;
   color: #c6ccdb;
   font-size: 20px;
 }
-.block {
+:where(html:not(:has(.classic))) .block {
   padding: 95px 0;
   border-bottom: 1px solid var(--line);
 }
-h2 {
+:where(html:not(:has(.classic))) h2 {
   font-size: clamp(40px, 5vw, 76px);
   margin: 15px 0 36px;
 }
-h3 {
+:where(html:not(:has(.classic))) h3 {
   font-size: clamp(21px, 2vw, 30px);
   line-height: 1.18;
   letter-spacing: -0.04em;
 }
-.search {
+:where(html:not(:has(.classic))) .search {
   max-width: 480px;
 }
-.filters {
+:where(html:not(:has(.classic))) .filters {
   margin-bottom: 26px;
   gap: 8px;
 }
-.filters button {
+:where(html:not(:has(.classic))) .filters button {
   padding: 9px 16px;
 }
-.rail,
-.ticker {
+:where(html:not(:has(.classic))) .rail,
+:where(html:not(:has(.classic))) .ticker {
   overflow: hidden;
   display: flex;
   margin: 24px 0;
   --cols: 3;
 }
-.run {
+:where(html:not(:has(.classic))) .run {
   display: grid;
   grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
   width: 100%;
   gap: 18px;
 }
-.moving .run,
-.ticker div {
+:where(html:not(:has(.classic))) .moving .run,
+:where(html:not(:has(.classic))) .ticker div {
   flex: none;
   width: max-content;
   display: flex;
@@ -265,92 +265,94 @@ h3 {
   padding-right: 18px;
   animation: slide var(--speed, 38s) linear infinite;
 }
-.moving {
+:where(html:not(:has(.classic))) .moving {
   container-type: inline-size;
 }
-.moving .run > * {
+:where(html:not(:has(.classic))) .moving .run > * {
   width: calc((100cqw + 18px) / var(--cols) - 18px);
   flex: none;
 }
-.rail:hover .run,
-.rail:focus-within .run,
-.ticker:hover div {
+:where(html:not(:has(.classic))) .rail:hover .run,
+:where(html:not(:has(.classic))) .rail:focus-within .run,
+:where(html:not(:has(.classic))) .ticker:hover div {
   animation-play-state: paused;
 }
-.rail:has(:focus-visible) {
+:where(html:not(:has(.classic))) .rail:has(:focus-visible) {
   overflow: auto;
 }
-.rail:has(:focus-visible) .run {
+:where(html:not(:has(.classic))) .rail:has(:focus-visible) .run {
   transform: none;
   animation: none;
 }
-.rail:has(:focus-visible) .run[aria-hidden='true'] {
+:where(html:not(:has(.classic)))
+  .rail:has(:focus-visible)
+  .run[aria-hidden="true"] {
   display: none;
 }
-.project,
-.card {
+:where(html:not(:has(.classic))) .project,
+:where(html:not(:has(.classic))) .card {
   background: #101218;
   border: 1px solid var(--line);
   border-radius: 18px;
   overflow: hidden;
   overflow-wrap: anywhere;
 }
-.project img,
-.puzzle {
+:where(html:not(:has(.classic))) .project img,
+:where(html:not(:has(.classic))) .puzzle {
   aspect-ratio: 1.56;
   width: 100%;
   object-fit: cover;
   object-position: top;
 }
-.puzzle {
+:where(html:not(:has(.classic))) .puzzle {
   display: grid;
   place-items: center;
   background: #182958;
   font-size: 50px;
 }
-.project small {
+:where(html:not(:has(.classic))) .project small {
   display: block;
   color: var(--accent);
   margin: 22px 22px 8px;
 }
-.project h3,
-.project p {
+:where(html:not(:has(.classic))) .project h3,
+:where(html:not(:has(.classic))) .project p {
   margin: 0 22px 18px;
 }
-.project h3 {
+:where(html:not(:has(.classic))) .project h3 {
   font-size: 23px;
 }
-.card {
+:where(html:not(:has(.classic))) .card {
   padding: 26px;
   display: flex;
   flex-direction: column;
 }
-.card h3 {
+:where(html:not(:has(.classic))) .card h3 {
   margin-top: 38px;
 }
-.card strong,
-.card a {
+:where(html:not(:has(.classic))) .card strong,
+:where(html:not(:has(.classic))) .card a {
   color: var(--accent);
 }
-blockquote {
+:where(html:not(:has(.classic))) blockquote {
   margin: 20px 0;
   line-height: 1.6;
 }
-.by {
+:where(html:not(:has(.classic))) .by {
   margin-top: auto;
   color: #bfc6d8;
   font-size: 14px;
 }
-.by img {
+:where(html:not(:has(.classic))) .by img {
   width: 38px;
   height: 38px;
   border-radius: 50%;
   object-fit: cover;
 }
-.stars {
+:where(html:not(:has(.classic))) .stars {
   color: #ffc867;
 }
-.line {
+:where(html:not(:has(.classic))) .line {
   display: grid;
   grid-template-columns: 32% 1fr auto;
   align-items: baseline;
@@ -358,68 +360,1711 @@ blockquote {
   padding: 32px 0;
   border-top: 1px solid var(--line);
 }
-.line p {
+:where(html:not(:has(.classic))) .line p {
   margin: 0;
   font-size: 17px;
 }
-.line b {
+:where(html:not(:has(.classic))) .line b {
   font-size: 26px;
 }
-.skill {
+:where(html:not(:has(.classic))) .skill {
   grid-template-columns: 22% 1fr 20%;
 }
-.skill p {
+:where(html:not(:has(.classic))) .skill p {
   margin: 12px 0;
 }
-.skill small {
+:where(html:not(:has(.classic))) .skill small {
   font-family: monospace;
 }
-.skill a {
+:where(html:not(:has(.classic))) .skill a {
   text-align: right;
 }
-.ticker div {
+:where(html:not(:has(.classic))) .ticker div {
   gap: 38px;
   padding: 20px 38px 20px 0;
   color: #bfc9df;
   font-weight: bold;
   white-space: nowrap;
 }
-.split {
+:where(html:not(:has(.classic))) .split {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
   gap: 8%;
   margin: 30px 0;
 }
-.split h3,
-.split img {
+:where(html:not(:has(.classic))) .split h3,
+:where(html:not(:has(.classic))) .split img {
   margin-bottom: 24px;
 }
-.split p,
-.detail p {
+:where(html:not(:has(.classic))) .split p,
+:where(html:not(:has(.classic))) .detail p {
   font-size: 18px;
   line-height: 1.75;
   margin: 0 0 24px;
 }
-.split strong {
+:where(html:not(:has(.classic))) .split strong {
   color: white;
 }
-.detail {
+:where(html:not(:has(.classic))) .detail {
   max-width: 860px;
   padding: 72px 0;
 }
-.detail img {
+:where(html:not(:has(.classic))) .detail img {
   margin: 32px auto;
   max-height: 850px;
   border-radius: 14px;
 }
-.detail h1 {
+:where(html:not(:has(.classic))) .detail h1 {
   font-size: clamp(43px, 5vw, 74px);
 }
-footer {
+:where(html:not(:has(.classic))) footer {
   padding: 40px 0;
   color: #b1bacc;
   font-size: 14px;
 }
+:where(html:not(:has(.classic))) .consent,
+:where(html:not(:has(.classic))) .privacy {
+  background: #111621;
+  border: 1px solid #333f58;
+  border-radius: 18px;
+  padding: 22px;
+  width: min(440px, 94vw);
+  color: white;
+  box-shadow: 0 14px 60px #0007;
+}
+:where(html:not(:has(.classic))) .consent {
+  position: fixed;
+  bottom: 18px;
+  right: 3%;
+  z-index: 8;
+}
+:where(html:not(:has(.classic))) .consent p,
+:where(html:not(:has(.classic))) .privacy p {
+  font-size: 14px;
+}
+:where(html:not(:has(.classic))) .consent button,
+:where(html:not(:has(.classic))) .privacy button {
+  padding: 8px 12px;
+}
+:where(html:not(:has(.classic))) .privacy h2 {
+  font-size: 28px;
+}
+:where(html:not(:has(.classic))) .privacyLink {
+  background: none;
+  border: 0;
+  color: inherit;
+}
+:where(html:not(:has(.classic))) .close {
+  float: right;
+}
+:where(html:not(:has(.classic))) dialog::backdrop {
+  background: #000a;
+}
+@keyframes float {
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+@keyframes slide {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+}
+@media (max-width: 1000px) {
+  :where(html:not(:has(.classic))) .rail {
+    --cols: 2;
+  }
+  :where(html:not(:has(.classic))) .intro p {
+    font-size: 16px;
+  }
+  :where(html:not(:has(.classic))) .intro .btn {
+    padding: 11px 15px;
+  }
+  :where(html:not(:has(.classic))) .hero {
+    grid-template-columns: 60% 40%;
+  }
+  :where(html:not(:has(.classic))) .networks {
+    font-size: 17px;
+  }
+}
+@media (max-width: 800px) {
+  :where(html:not(:has(.classic))) .menu {
+    display: block;
+  }
+  :where(html:not(:has(.classic))) nav {
+    display: none;
+  }
+  :where(html:not(:has(.classic))) nav.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: #10131a;
+    overflow: auto;
+    max-height: 80vh;
+  }
+  :where(html:not(:has(.classic))) .hero,
+  :where(html:not(:has(.classic))) .line,
+  :where(html:not(:has(.classic))) .split {
+    display: block;
+  }
+  :where(html:not(:has(.classic))) .hero {
+    padding: 45px 0 10px;
+    min-height: auto;
+  }
+  :where(html:not(:has(.classic))) .hero h1,
+  :where(html:not(:has(.classic))) .hero h2 {
+    font-size: min(10.35vw, 66px);
+  }
+  :where(html:not(:has(.classic))) .orbit {
+    width: min(92%, 370px);
+    margin: 15px auto;
+  }
+  :where(html:not(:has(.classic))) .block {
+    padding: 60px 0;
+  }
+  :where(html:not(:has(.classic))) .line p,
+  :where(html:not(:has(.classic))) .split form,
+  :where(html:not(:has(.classic))) .split > div + div,
+  :where(html:not(:has(.classic))) .skill h3 {
+    margin-top: 18px;
+  }
+  :where(html:not(:has(.classic))) .skill a {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+  }
+  :where(html:not(:has(.classic))) .networks {
+    justify-content: center;
+    gap: 18px;
+  }
+  :where(html:not(:has(.classic))) .actions {
+    gap: 8px;
+  }
+  :where(html:not(:has(.classic))) .by {
+    gap: 6px;
+  }
+}
+@media (max-width: 660px) {
+  :where(html:not(:has(.classic))) .rail {
+    --cols: 1;
+  }
+  :where(html:not(:has(.classic))) .consent {
+    bottom: 8px;
+  }
+  :where(html:not(:has(.classic))) .intro .eyebrow {
+    font-size: 11px;
+  }
+  :where(html:not(:has(.classic))) .card {
+    padding: 20px;
+  }
+  :where(html:not(:has(.classic))) .intro .btn {
+    font-size: 13px;
+  }
+  :where(html:not(:has(.classic))) .filters button {
+    font-size: 13px;
+    padding: 8px 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(html:not(:has(.classic))) * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+  :where(html:not(:has(.classic))) .run[aria-hidden="true"],
+  :where(html:not(:has(.classic))) .ticker div + div {
+    display: none;
+  }
+  :where(html:not(:has(.classic))) .moving,
+  :where(html:not(:has(.classic))) .ticker {
+    overflow: auto;
+  }
+}
+@media (min-width: 801px) {
+  :where(html:not(:has(.classic))) .hero .intro {
+    min-width: 0;
+  }
+  :where(html:not(:has(.classic))) .hero .intro p {
+    max-width: min(94%, 510px);
+  }
+}
+
+:where(html:has(.classic)) * {
+  box-sizing: border-box;
+}
+html:has(.classic) {
+  scroll-behavior: smooth;
+  scroll-padding-top: 78px;
+  background: #060709;
+  color: #f7f8fc;
+  font:
+    16px Arial,
+    sans-serif;
+  --b: #527dff;
+  --line: #ffffff20;
+}
+:where(html:has(.classic)) body,
+:where(html:has(.classic)) h1,
+:where(html:has(.classic)) h2,
+:where(html:has(.classic)) blockquote {
+  margin: 0;
+}
+:where(html:has(.classic)) a,
+:where(html:has(.classic)) button {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+:where(html:has(.classic)) button,
+:where(html:has(.classic)) input,
+:where(html:has(.classic)) select,
+:where(html:has(.classic)) textarea {
+  font: inherit;
+}
+:where(html:has(.classic)) button {
+  border: none;
+  background: none;
+}
+:where(html:has(.classic)) a,
+:where(html:has(.classic)) button,
+:where(html:has(.classic)) .tile {
+  transition: 0.22s;
+}
+:where(html:has(.classic)) a:hover,
+:where(html:has(.classic)) nav .active,
+:where(html:has(.classic)) em {
+  color: var(--b);
+  font-style: normal;
+}
+:where(html:has(.classic)) .wrap {
+  width: min(86%, 1320px);
+  margin: auto;
+}
+:where(html:has(.classic)) .bar,
+:where(html:has(.classic)) .actions,
+:where(html:has(.classic)) .strip,
+:where(html:has(.classic)) #social,
+:where(html:has(.classic)) .btn,
+:where(html:has(.classic)) .status,
+:where(html:has(.classic)) nav,
+:where(html:has(.classic)) #filters {
+  display: flex;
+  align-items: center;
+}
+:where(html:has(.classic)) .bar,
+:where(html:has(.classic)) .strip,
+:where(html:has(.classic)) #social {
+  justify-content: space-between;
+}
+:where(html:has(.classic)) header {
+  position: sticky;
+  top: 0;
+  background: #060709ec;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+  z-index: 5;
+}
+:where(html:has(.classic)) header .bar {
+  height: 86px;
+}
+:where(html:has(.classic)) nav {
+  gap: 38px;
+  color: #b8bbc4;
+  font-size: 15px;
+}
+:where(html:has(.classic)) nav .active {
+  position: relative;
+  color: white;
+}
+:where(html:has(.classic)) nav .active:after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 45%;
+  background: var(--b);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+:where(html:has(.classic)) .btn {
+  display: inline-flex;
+  justify-content: center;
+  gap: 20px;
+  font-weight: 500;
+  border-radius: 50px;
+  border: 1px solid #ffffff42;
+  padding: 0 25px;
+  height: 54px;
+  font-size: 15px;
+}
+:where(html:has(.classic)) .small {
+  height: 44px;
+  padding: 0 21px;
+  gap: 14px;
+}
+:where(html:has(.classic)) .btn span {
+  font-size: 21px;
+}
+:where(html:has(.classic)) .btn:hover,
+:where(html:has(.classic)) #filters button:hover,
+:where(html:has(.classic)) .review button:hover {
+  border-color: var(--b);
+  color: white;
+  background: #182957;
+}
+:where(html:has(.classic)) .primary {
+  background: #416cfb;
+  border-color: #527dff;
+  color: white;
+}
+:where(html:has(.classic)) .primary:hover {
+  background: #315de6;
+  transform: translateY(-3px);
+}
+:where(html:has(.classic)) #menu {
+  display: none;
+}
+:where(html:has(.classic)) .hero {
+  min-height: clamp(630px, 76vh, 880px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 66px 0;
+}
+:where(html:has(.classic)) .intro {
+  position: relative;
+  pointer-events: none;
+}
+:where(html:has(.classic)) .intro a {
+  pointer-events: auto;
+}
+:where(html:has(.classic)) .status {
+  gap: 12px;
+  color: #d0d4dc;
+  font-size: 14px;
+}
+:where(html:has(.classic)) .status b {
+  background: #5ae6ad;
+  box-shadow:
+    0 0 0 5px #58e2aa13,
+    0 0 17px #58e2aa66;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+:where(html:has(.classic)) h1 {
+  font-size: clamp(80px, 8.8vw, 140px);
+  letter-spacing: -0.082em;
+  line-height: 0.91;
+  margin: 32px 0;
+  font-weight: 600;
+  margin-left: -0.055em;
+}
+:where(html:has(.classic)) .role {
+  font-size: clamp(20px, 1.75vw, 28px);
+  letter-spacing: -0.035em;
+  font-weight: 500;
+}
+:where(html:has(.classic)) p {
+  color: #a8adb9;
+  font-size: 18px;
+  line-height: 1.6;
+}
+:where(html:has(.classic)) .intro p {
+  max-width: 450px;
+  margin: 17px 0 32px;
+}
+:where(html:has(.classic)) .actions {
+  gap: 14px;
+}
+:where(html:has(.classic)) .art {
+  position: absolute;
+  width: 56%;
+  right: -5%;
+  height: 100%;
+  top: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse, #17296b55, transparent 68%);
+}
+:where(html:has(.classic)) .art img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: contain;
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(ellipse, black 55%, transparent 74%);
+  animation: float 9s ease-in-out infinite;
+  transition: translate 0.5s;
+}
+:where(html:has(.classic)) .art i,
+:where(html:has(.classic)) .coordinate {
+  position: absolute;
+  font: 16px monospace;
+  color: #74798a;
+}
+:where(html:has(.classic)) .art i:first-of-type {
+  left: 14%;
+  top: 15%;
+}
+:where(html:has(.classic)) .art i:nth-of-type(2) {
+  right: 9%;
+  top: 24%;
+}
+:where(html:has(.classic)) .coordinate {
+  right: 9%;
+  bottom: 8%;
+  letter-spacing: 1px;
+  font-size: 11px;
+}
+@keyframes float {
+  50% {
+    transform: translateY(-10px) rotate(4deg);
+  }
+}
+:where(html:has(.classic)) .strip {
+  border-block: 1px solid var(--line);
+  padding: 36px 0;
+  gap: 7%;
+}
+:where(html:has(.classic)) label {
+  font: 12px monospace;
+  color: #829dff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+:where(html:has(.classic)) .strip label {
+  color: #969ca9;
+  white-space: nowrap;
+}
+:where(html:has(.classic)) #social {
+  flex: 1;
+}
+:where(html:has(.classic)) #social a,
+:where(html:has(.classic)) .network {
+  font-size: 22px;
+  letter-spacing: -1px;
+  font-weight: bold;
+  color: #b7bbc5;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+:where(html:has(.classic)) #social a:hover {
+  color: white;
+}
+:where(html:has(.classic)) #social svg,
+:where(html:has(.classic)) .network svg {
+  width: 27px;
+  height: 27px;
+  fill: currentColor;
+}
+:where(html:has(.classic)) #social a:nth-child(3) {
+  font-size: 28px;
+  letter-spacing: -2px;
+}
+:where(html:has(.classic)) #social a:last-child {
+  font-size: 20px;
+  letter-spacing: 0;
+}
+:where(html:has(.classic)) section[id] {
+  padding: 110px 0;
+  border-bottom: 1px solid var(--line);
+}
+:where(html:has(.classic)) h2 {
+  font-size: clamp(48px, 5.6vw, 92px);
+  letter-spacing: -0.065em;
+  line-height: 1.02;
+  margin: 18px 0 36px;
+}
+:where(html:has(.classic)) #filters {
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+:where(html:has(.classic)) #filters button,
+:where(html:has(.classic)) .review button,
+:where(html:has(.classic)) #close {
+  border: 1px solid var(--line);
+  border-radius: 40px;
+  padding: 11px 18px;
+  color: #bdc4d2;
+  font-size: 14px;
+}
+:where(html:has(.classic)) #filters .on {
+  color: #060709;
+  background: white;
+}
+:where(html:has(.classic)) #grid,
+:where(html:has(.classic)) #cards,
+:where(html:has(.classic)) .split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+:where(html:has(.classic)) .tile,
+:where(html:has(.classic)) #cards a,
+:where(html:has(.classic)) .review,
+:where(html:has(.classic)) dialog {
+  background: #0e1016;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 30px;
+  overflow: hidden;
+  text-align: left;
+}
+:where(html:has(.classic)) .tile:hover,
+:where(html:has(.classic)) #cards a:hover {
+  border-color: var(--b);
+  transform: translateY(-3px);
+}
+:where(html:has(.classic)) .tile p {
+  font-size: 16px;
+  margin: 0;
+}
+:where(html:has(.classic)) .tile h3,
+:where(html:has(.classic)) h3 {
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  margin: 16px 0;
+}
+:where(html:has(.classic)) .tile span {
+  float: right;
+  color: var(--b);
+}
+:where(html:has(.classic)) .tile img {
+  width: calc(100% + 60px);
+  margin: -30px -30px 24px;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+:where(html:has(.classic)) #expand {
+  display: flex;
+  margin: 30px auto 0;
+}
+:where(html:has(.classic)) details {
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+}
+:where(html:has(.classic)) summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: clamp(23px, 3vw, 40px);
+  letter-spacing: -0.04em;
+}
+:where(html:has(.classic)) summary:after {
+  content: "+";
+  float: right;
+  color: var(--b);
+}
+:where(html:has(.classic)) details[open] summary:after {
+  content: "−";
+}
+:where(html:has(.classic)) details p {
+  max-width: 650px;
+}
+:where(html:has(.classic)) .split {
+  gap: 8%;
+  color: #b5bac6;
+}
+:where(html:has(.classic)) .split h2,
+:where(html:has(.classic)) .split h3,
+:where(html:has(.classic)) .split .btn {
+  color: white;
+}
+:where(html:has(.classic)) .split h3 {
+  font-size: 20px;
+  margin: 30px 0 6px;
+}
+:where(html:has(.classic)) #cards {
+  grid-template-columns: repeat(6, 1fr);
+}
+:where(html:has(.classic)) #cards a {
+  grid-column: span 2;
+}
+:where(html:has(.classic)) #cards a:nth-child(n + 4) {
+  grid-column: span 3;
+}
+:where(html:has(.classic)) #cards strong {
+  display: block;
+  font-size: 32px;
+  letter-spacing: -0.05em;
+  margin: 28px 0 10px;
+}
+:where(html:has(.classic)) .network {
+  color: white;
+}
+:where(html:has(.classic)) .network:after {
+  content: "↗";
+  margin-left: auto;
+  color: var(--b);
+}
+:where(html:has(.classic)) .review {
+  margin-top: 22px;
+  padding: 5%;
+}
+:where(html:has(.classic)) blockquote {
+  font-size: clamp(21px, 2.4vw, 38px);
+  line-height: 1.32;
+  letter-spacing: -0.035em;
+  margin: 28px 0;
+}
+:where(html:has(.classic)) .review strong {
+  color: #aaa;
+  font-weight: 400;
+}
+:where(html:has(.classic)) input,
+:where(html:has(.classic)) textarea,
+:where(html:has(.classic)) select {
+  width: 100%;
+  border-radius: 12px;
+  padding: 17px;
+  background: #111319;
+  border: 1px solid #30333c;
+  color: white;
+  margin-bottom: 14px;
+}
+:where(html:has(.classic)) #channels a,
+:where(html:has(.classic)) article a {
+  display: inline-block;
+  color: #8daaff;
+  margin: 10px 18px 10px 0;
+}
+:where(html:has(.classic)) footer {
+  padding: 40px 0;
+  color: #aaa;
+}
+:where(html:has(.classic)) dialog {
+  color: white;
+  width: min(620px, 94%);
+  overflow: auto;
+  padding: 40px;
+}
+:where(html:has(.classic)) dialog::backdrop {
+  background: #000b;
+  backdrop-filter: blur(8px);
+}
+:where(html:has(.classic)) #close {
+  float: right;
+  font-size: 24px;
+  padding: 4px 12px;
+}
+:where(html:has(.classic)) dialog h2 {
+  font-size: 42px;
+}
+:where(html:has(.classic)) body:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 960px) {
+  :where(html:has(.classic)) .wrap {
+    width: 90%;
+  }
+  :where(html:has(.classic)) nav {
+    gap: 20px;
+  }
+  :where(html:has(.classic)) .hero {
+    min-height: 565px;
+  }
+  :where(html:has(.classic)) h1 {
+    font-size: 9vw;
+  }
+  :where(html:has(.classic)) .intro p {
+    max-width: 365px;
+  }
+  :where(html:has(.classic)) .art {
+    width: 52%;
+  }
+  :where(html:has(.classic)) .role {
+    font-size: 18px;
+  }
+  :where(html:has(.classic)) .strip {
+    gap: 4%;
+  }
+  :where(html:has(.classic)) #social a {
+    font-size: 18px;
+  }
+  :where(html:has(.classic)) #cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  :where(html:has(.classic)) #cards a:nth-child(n) {
+    grid-column: auto;
+  }
+  :where(html:has(.classic)) .split {
+    gap: 38px;
+  }
+}
+@media (max-width: 760px) {
+  :where(html:has(.classic)) header .bar {
+    height: 68px;
+  }
+  :where(html:has(.classic)) .brand svg {
+    width: 54px;
+  }
+  :where(html:has(.classic)) .small {
+    margin-left: auto;
+    height: 38px;
+    font-size: 14px;
+  }
+  :where(html:has(.classic)) #menu {
+    display: block;
+    font-size: 22px;
+    margin-left: 10px;
+  }
+  :where(html:has(.classic)) nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 67px;
+    width: 100%;
+    background: #0c0e14;
+    padding: 28px;
+    flex-direction: column;
+    gap: 26px;
+  }
+  :where(html:has(.classic)) nav.open {
+    display: flex;
+  }
+  :where(html:has(.classic)) .hero {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 44px 0 0;
+    align-items: stretch;
+  }
+  :where(html:has(.classic)) .art {
+    position: relative;
+    width: 100%;
+    right: 0;
+    height: min(85vw, 415px);
+    margin-top: 10px;
+  }
+  :where(html:has(.classic)) .coordinate {
+    right: 0;
+    bottom: 4%;
+  }
+  :where(html:has(.classic)) h1 {
+    font-size: 15.6vw;
+    margin: 25px 0;
+  }
+  :where(html:has(.classic)) .intro p {
+    font-size: 16px;
+    margin: 13px 0 22px;
+  }
+  :where(html:has(.classic)) .role {
+    font-size: clamp(15px, 4.35vw, 21px);
+  }
+  :where(html:has(.classic)) .actions {
+    gap: 8px;
+  }
+  :where(html:has(.classic)) .btn {
+    padding: 0 16px;
+    gap: 10px;
+    font-size: 14px;
+    height: 46px;
+  }
+  :where(html:has(.classic)) .strip {
+    display: block;
+    padding: 25px 0;
+  }
+  :where(html:has(.classic)) .strip label {
+    display: none;
+  }
+  :where(html:has(.classic)) #social {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 24px;
+  }
+  :where(html:has(.classic)) section[id] {
+    padding: 65px 0;
+  }
+  :where(html:has(.classic)) #grid,
+  :where(html:has(.classic)) #cards,
+  :where(html:has(.classic)) .split {
+    grid-template-columns: 1fr;
+  }
+  :where(html:has(.classic)) .tile {
+    padding: 22px;
+  }
+  :where(html:has(.classic)) .tile img {
+    width: calc(100% + 44px);
+    margin: -22px -22px 15px;
+  }
+  :where(html:has(.classic)) #filters button {
+    padding: 10px 13px;
+  }
+  :where(html:has(.classic)) .review {
+    padding: 25px;
+  }
+  :where(html:has(.classic)) dialog {
+    padding: 25px;
+  }
+  :where(html:has(.classic)) footer {
+    font-size: 13px;
+  }
+  :where(html:has(.classic)) .review button {
+    padding: 10px 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(html:has(.classic)) * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+:where(html:has(.classic)) .coordinate {
+  bottom: 3%;
+  color: #989eab;
+}
+:where(html:has(.classic)) .tile {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+:where(html:has(.classic)) .tile h3,
+:where(html:has(.classic)) .tile img {
+  flex-shrink: 0;
+}
+:where(html:has(.classic)) .tile h3 {
+  width: 100%;
+}
+:where(html:has(.classic)) .tile label {
+  cursor: pointer;
+}
+:where(html:has(.classic)) article a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  :where(html:has(.classic)) .coordinate {
+    display: none;
+  }
+}
+:where(html:has(.classic)) .platform {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+:where(html:has(.classic)) .p0 {
+  color: #fff;
+}
+:where(html:has(.classic)) .p1 {
+  color: #3193f5;
+}
+:where(html:has(.classic)) .p2 {
+  color: #1dbf73;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+}
+:where(html:has(.classic)) .p3 {
+  color: #42c435;
+}
+:where(html:has(.classic)) .p4 {
+  color: #3fa9ef;
+  font-weight: 800;
+}
+:where(html:has(.classic)) .p4 b {
+  color: #ff9b21;
+}
+:where(html:has(.classic)) .platform.p4,
+:where(html:has(.classic)) .platform.p2 {
+  gap: 0;
+}
+:where(html:has(.classic)) .platform.p2 {
+  font-size: 1.25em;
+}
+:where(html:has(.classic)) .platform:hover {
+  filter: brightness(1.2);
+}
+:where(html:has(.classic)) #social a:hover {
+  transform: translateY(-3px);
+}
+:where(html:has(.classic)) #cards a:hover {
+  border-color: #aaa;
+  color: white;
+}
+:where(html:has(.classic)) .network:after {
+  color: #aaa;
+}
+:where(html:has(.classic)) .wa,
+:where(html:has(.classic)) .split .wa {
+  background: #25d366;
+  color: #052513;
+  font-weight: 600;
+  border: 0;
+}
+:where(html:has(.classic)) .wa:hover,
+:where(html:has(.classic)) .split .wa:hover,
+:where(html:has(.classic)) .bubble:hover {
+  background: #61ed96;
+  color: #042413;
+}
+:where(html:has(.classic)) .bubble {
+  display: grid;
+  place-items: center;
+  background: #19bf59;
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  border-radius: 50%;
+  width: 54px;
+  height: 54px;
+  box-shadow: 0 5px 24px #0006;
+  z-index: 4;
+}
+:where(html:has(.classic)) footer {
+  padding-right: 56px;
+}
+:where(html:has(.classic)) #search {
+  max-width: 440px;
+}
+:where(html:has(.classic)) #results,
+:where(html:has(.classic)) .pager span {
+  font-size: 14px;
+  color: #a7b2c8;
+  margin: 0 0 18px;
+}
+:where(html:has(.classic)) .pager span {
+  margin: 0;
+}
+:where(html:has(.classic)) #sources,
+:where(html:has(.classic)) .pager {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+:where(html:has(.classic)) .pager {
+  margin: 25px 0 0;
+}
+:where(html:has(.classic)) .pager[hidden] {
+  display: none;
+}
+:where(html:has(.classic)) .pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+:where(html:has(.classic)) #sources button[aria-pressed="true"] {
+  border-color: currentColor;
+  background: #ffffff0b;
+}
+:where(html:has(.classic)) #sources button:hover {
+  background: #ffffff15;
+  color: inherit;
+}
+:where(html:has(.classic)) #feedback {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+:where(html:has(.classic)) .testimonial {
+  display: flex;
+  flex-direction: column;
+  background: #101218;
+  border: 1px solid var(--line);
+  padding: 30px;
+  border-radius: 20px;
+}
+:where(html:has(.classic)) .testimonial strong {
+  color: #ffc465;
+  letter-spacing: 3px;
+}
+:where(html:has(.classic)) .testimonial blockquote {
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+:where(html:has(.classic)) .testimonial small {
+  color: #aaa;
+  margin-top: auto;
+}
+:where(html:has(.classic)) .cover {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/9;
+  background: #181b23;
+  overflow: hidden;
+  width: 100%;
+  border-radius: 12px;
+}
+:where(html:has(.classic)) .tile .cover {
+  margin-bottom: 23px;
+}
+:where(html:has(.classic)) .tile .cover img,
+:where(html:has(.classic)) article .cover img {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+:where(html:has(.classic)) dialog {
+  width: min(850px, 95%);
+}
+:where(html:has(.classic)) article .cover {
+  cursor: zoom-in;
+}
+:where(html:has(.classic)) article .cover.zoom {
+  aspect-ratio: auto;
+  cursor: zoom-out;
+}
+:where(html:has(.classic)) article .cover.zoom img {
+  height: auto;
+}
+:where(html:has(.classic)) #close {
+  position: sticky;
+  top: 0;
+  background: #111827;
+}
+:where(html:has(.classic)) article .pager button {
+  height: 38px;
+}
+:where(html:has(.classic)) article .cover.puzzle {
+  cursor: default;
+}
+:where(html:has(.classic)) .puzzle {
+  display: flex;
+  justify-content: space-evenly;
+  background: linear-gradient(120deg, #212d4f, #0a0f18);
+}
+:where(html:has(.classic)) .puzzle div {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  width: 43%;
+  aspect-ratio: 1;
+  background: #8896bb;
+  gap: 1px;
+}
+:where(html:has(.classic)) .puzzle b {
+  background: #142342;
+  display: grid;
+  place-items: center;
+  font-size: clamp(9px, 1vw, 16px);
+}
+:where(html:has(.classic)) .puzzle small {
+  max-width: 35%;
+  font-size: 18px;
+}
+:where(html:has(.classic)) form button {
+  margin-bottom: 12px;
+}
+:where(html:has(.classic)) nav {
+  gap: 26px;
+}
+@media (max-width: 960px) {
+  :where(html:has(.classic)) nav {
+    gap: 15px;
+  }
+  :where(html:has(.classic)) .bubble {
+    width: 46px;
+    height: 46px;
+    right: 14px;
+    bottom: 14px;
+  }
+}
+@media (max-width: 760px) {
+  :where(html:has(.classic)) #feedback {
+    grid-template-columns: 1fr;
+  }
+  :where(html:has(.classic)) .testimonial {
+    padding: 22px;
+  }
+  :where(html:has(.classic)) .testimonial blockquote {
+    font-size: 16px;
+  }
+  :where(html:has(.classic)) #sources button {
+    font-size: 13px;
+    padding: 0 12px;
+  }
+  :where(html:has(.classic)) nav {
+    gap: 26px;
+  }
+  :where(html:has(.classic)) .pager button {
+    font-size: 13px;
+    padding: 0 12px;
+  }
+  :where(html:has(.classic)) .tile h3 {
+    font-size: 23px;
+  }
+  :where(html:has(.classic)) footer {
+    font-size: 11px;
+  }
+}
+:where(html:has(.classic)) #grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+:where(html:has(.classic)) .tile {
+  padding: 15px;
+  border-radius: 17px;
+}
+:where(html:has(.classic)) .tile .cover {
+  margin-bottom: 16px;
+  border-radius: 9px;
+}
+:where(html:has(.classic)) .tile h3 {
+  font-size: 21px;
+  margin: 10px 0;
+}
+:where(html:has(.classic)) .tile p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+:where(html:has(.classic)) .tile label {
+  font-size: 10px;
+}
+:where(html:has(.classic)) .tile .cover img {
+  transition: transform 0.48s;
+}
+:where(html:has(.classic)) .tile:hover .cover img {
+  transform: scale(1.045);
+}
+:where(html:has(.classic)) .toolrow {
+  margin-bottom: 20px;
+}
+:where(html:has(.classic)) #results,
+:where(html:has(.classic)) .toolrow .pager {
+  margin: 0;
+}
+:where(html:has(.classic)) .toolrow .btn,
+:where(html:has(.classic)) .railControl .btn {
+  height: 39px;
+  padding: 0 15px;
+}
+:where(html:has(.classic)) .railControl {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+:where(html:has(.classic)) #cards {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  padding: 5px 0;
+}
+:where(html:has(.classic)) #cards a {
+  flex: 0 0 calc((100% - 44px) / 3);
+  scroll-snap-align: start;
+}
+:where(html:has(.classic)) #cards strong {
+  font-size: 28px;
+}
+:where(html:has(.classic)) .testimonial small {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+:where(html:has(.classic)) .testimonial small b {
+  color: white;
+  font-size: 16px;
+}
+:where(html:has(.classic)) .testimonial small img,
+:where(html:has(.classic)) .testimonial small span {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  background: #253048;
+  display: grid;
+  place-items: center;
+  color: white;
+}
+:where(html:has(.classic)) .tools {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  color: #9da9c0;
+  border-bottom: 1px solid var(--line);
+}
+:where(html:has(.classic)) .tools div {
+  display: flex;
+  min-width: 100%;
+  flex: none;
+  justify-content: space-around;
+  padding: 20px 0;
+  animation: scrolling 35s linear infinite;
+}
+:where(html:has(.classic)) .tools span {
+  padding: 0 26px;
+  font-weight: bold;
+  letter-spacing: -0.035em;
+}
+:where(html:has(.classic)) .tools span:before {
+  content: "✦";
+  color: var(--b);
+  margin-right: 30px;
+}
+:where(html:has(.classic)) .tools button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 54px;
+  background: #060709;
+}
+:where(html:has(.classic)) .tools.paused div,
+:where(html:has(.classic)) .tools:hover div {
+  animation-play-state: paused;
+}
+@keyframes scrolling {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+:where(html:has(.classic)) .arrived,
+:where(html:has(.classic)) .tile,
+:where(html:has(.classic)) .testimonial,
+:where(html:has(.classic)) dialog[open],
+:where(html:has(.classic)) details[open] p,
+:where(html:has(.classic)) .intro > * {
+  animation: arrive 0.52s ease-out both;
+}
+:where(html:has(.classic)) .tile:nth-child(3n + 2),
+:where(html:has(.classic)) .testimonial:nth-child(2),
+:where(html:has(.classic)) .intro h1 {
+  animation-delay: 0.06s;
+}
+:where(html:has(.classic)) .tile:nth-child(3n),
+:where(html:has(.classic)) .intro .role {
+  animation-delay: 0.12s;
+}
+:where(html:has(.classic)) .intro p,
+:where(html:has(.classic)) .intro .actions {
+  animation-delay: 0.18s;
+}
+:where(html:has(.classic)) details a {
+  display: inline-block;
+  margin: 6px 8px 6px 0;
+  color: #a4baff;
+}
+:where(html:has(.classic)) button:focus-visible,
+:where(html:has(.classic)) a:focus-visible {
+  outline: 2px solid #95baff;
+  outline-offset: 3px;
+}
+:where(html:has(.classic)) .bubble:hover {
+  transform: scale(1.1);
+}
+:where(html:has(.classic)) #feedback,
+:where(html:has(.classic)) #grid,
+:where(html:has(.classic)) article {
+  touch-action: pan-y pinch-zoom;
+}
+@media (max-width: 999px) {
+  :where(html:has(.classic)) #grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  :where(html:has(.classic)) #cards a {
+    flex-basis: calc((100% - 22px) / 2);
+  }
+}
+@media (max-width: 699px) {
+  :where(html:has(.classic)) #cards a {
+    flex-basis: 92%;
+  }
+  :where(html:has(.classic)) #feedback {
+    grid-template-columns: 1fr;
+  }
+  :where(html:has(.classic)) .toolrow .pager {
+    gap: 5px;
+  }
+  :where(html:has(.classic)) .toolrow .btn {
+    padding: 0 11px;
+  }
+  :where(html:has(.classic)) #results {
+    font-size: 12px;
+  }
+}
+@media (max-width: 619px) {
+  :where(html:has(.classic)) #grid {
+    grid-template-columns: 1fr;
+  }
+  :where(html:has(.classic)) .tile {
+    padding: 16px;
+  }
+  :where(html:has(.classic)) .tile .cover {
+    aspect-ratio: 2.1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(html:has(.classic)) #cards {
+    scroll-behavior: auto;
+  }
+  :where(html:has(.classic)) .tools {
+    overflow: auto;
+  }
+  :where(html:has(.classic)) .tools button,
+  :where(html:has(.classic)) .tools div + div {
+    display: none;
+  }
+}
+:where(html:has(.classic)) .detail {
+  max-width: 860px;
+  padding: 65px 0 120px;
+}
+:where(html:has(.classic)) .detail h1 {
+  font-size: clamp(44px, 7vw, 84px);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+:where(html:has(.classic)) .detail h2,
+:where(html:has(.classic)) .directory summary {
+  font-size: clamp(24px, 3vw, 36px);
+  letter-spacing: -0.035em;
+  margin: 36px 0 14px;
+}
+:where(html:has(.classic)) .detail a:not(.btn) {
+  color: #94aeff;
+  display: inline-block;
+  margin: 10px 18px 10px 0;
+  overflow-wrap: anywhere;
+}
+:where(html:has(.classic)) .detail img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  margin: 30px auto;
+  border-radius: 12px;
+}
+:where(html:has(.classic)) .detail hr {
+  margin: 42px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+:where(html:has(.classic)) .detail .btn {
+  margin: 12px 8px 0 0;
+}
+:where(html:has(.classic)) .directory {
+  margin-top: 26px;
+  padding: 0;
+  border: none;
+}
+:where(html:has(.classic)) .directory summary {
+  font-size: 20px;
+}
+:where(html:has(.classic)) .testimonial blockquote {
+  white-space: pre-line;
+}
+:where(html:has(.classic)) .testimonial small {
+  overflow-wrap: anywhere;
+}
+:where(html:has(.classic)) #reviews .pager button[aria-label] {
+  font-size: 13px;
+  padding: 0 12px;
+  height: 38px;
+}
+@media (max-width: 460px) {
+  :where(html:has(.classic)) #reviews .pager {
+    gap: 5px;
+  }
+  :where(html:has(.classic)) #reviews .pager button {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+}
+:where(html:has(.classic)) #grid.moving,
+:where(html:has(.classic)) #feedback.moving,
+:where(html:has(.classic)) #cards.moving,
+:where(html:has(.classic)) .photos.moving {
+  display: block;
+  overflow: clip;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  padding: 6px 0;
+}
+:where(html:has(.classic)) .belt {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  will-change: transform;
+}
+:where(html:has(.classic)) #cards .belt > a,
+:where(html:has(.classic)) .belt > .tile,
+:where(html:has(.classic)) .belt > .testimonial,
+:where(html:has(.classic)) .belt > .cover {
+  flex: 0 0 var(--card);
+  width: var(--card);
+  min-width: 0;
+  animation: none;
+}
+:where(html:has(.classic)) .belt .testimonial {
+  padding: 22px;
+}
+:where(html:has(.classic)) .belt blockquote {
+  font-size: 16px;
+  margin: 20px 0;
+}
+:where(html:has(.classic)) .belt .testimonial small {
+  font-size: 12px;
+}
+:where(html:has(.classic)) .belt .testimonial small b {
+  font-size: 14px;
+}
+:where(html:has(.classic)) .belt .testimonial strong {
+  letter-spacing: 1px;
+}
+:where(html:has(.classic)) .belt .cover.zoom {
+  align-self: start;
+}
+:where(html:has(.classic)) .railControl[hidden] {
+  display: none;
+}
+:where(html:has(.classic)) #reviews .pager {
+  justify-content: center;
+}
+@media (hover: none) {
+  :where(html:has(.classic)) .tools:hover div {
+    animation-play-state: running;
+  }
+}
+
+/* Client-first homepage */
+:where(html:has(.classic)) .hero .intro {
+  width: 60%;
+  pointer-events: auto;
+}
+:where(html:has(.classic)) .hero h1 {
+  font-size: clamp(44px, 5.75vw, 89px);
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+  margin: 26px 0 20px;
+}
+:where(html:has(.classic)) .verbs {
+  position: relative;
+  display: block;
+  height: 1.19em;
+  overflow: hidden;
+}
+:where(html:has(.classic)) .verbs em {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  opacity: 0;
+  color: #759aff;
+  animation: wordTurn 14s infinite;
+}
+:where(html:has(.classic)) .verbs em:nth-child(1) {
+  animation-delay: -0.5s;
+}
+:where(html:has(.classic)) .verbs em:nth-child(2) {
+  animation-delay: 3s;
+}
+:where(html:has(.classic)) .verbs em:nth-child(3) {
+  animation-delay: 6.5s;
+}
+:where(html:has(.classic)) .verbs em:nth-child(4) {
+  animation-delay: 10s;
+}
+@keyframes wordTurn {
+  0% {
+    opacity: 0;
+    transform: translateY(85%);
+  }
+  4%,
+  24% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  28%,
+  100% {
+    opacity: 0;
+    transform: translateY(-90%);
+  }
+}
+:where(html:has(.classic)) .hero .role {
+  font-size: clamp(16px, 1.45vw, 22px);
+  color: #e0e5ef;
+}
+:where(html:has(.classic)) .hero .intro p {
+  max-width: min(95%, 505px);
+  font-size: clamp(16px, 1.25vw, 19px);
+}
+:where(html:has(.classic)) .hero .art {
+  width: 51%;
+  right: -4%;
+}
+:where(html:has(.classic)) .actions {
+  flex-wrap: wrap;
+}
+:where(html:has(.classic)) .proof {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 24px;
+  color: #b5bed2;
+}
+:where(html:has(.classic)) .proof strong {
+  color: #89a6ff;
+}
+:where(html:has(.classic)) .skill {
+  display: grid;
+  grid-template-columns: 22% 1fr 20%;
+  gap: 4%;
+  padding: 34px 0;
+  border-top: 1px solid var(--line);
+  align-items: baseline;
+}
+:where(html:has(.classic)) .skill strong {
+  color: #99b1ff;
+  font-size: 16px;
+}
+:where(html:has(.classic)) .skill h3 {
+  font-size: clamp(23px, 2.1vw, 34px);
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+:where(html:has(.classic)) .skill p {
+  margin: 10px 0 14px;
+  font-size: 17px;
+}
+:where(html:has(.classic)) .skill small {
+  font: 14px/1.6 monospace;
+  color: #c1cadd;
+}
+:where(html:has(.classic)) .skill a {
+  justify-self: end;
+  border-bottom: 1px solid #527dff;
+  padding-bottom: 6px;
+}
+:where(html:has(.classic)) #inquiry {
+  min-width: 0;
+}
+:where(html:has(.classic)) #inquiry label {
+  display: block;
+  font:
+    500 15px Arial,
+    sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #e0e6f3;
+  margin-bottom: 8px;
+}
+:where(html:has(.classic)) #inquiry textarea {
+  resize: vertical;
+}
+:where(html:has(.classic)) #inquiry :focus-visible,
+:where(html:has(.classic)) .skill a:focus-visible {
+  outline: 2px solid #84a1ff;
+  outline-offset: 3px;
+}
+:where(html:has(.classic)) #notice {
+  font-size: 14px;
+  margin: 0;
+}
+@media (min-width: 761px) and (max-width: 1080px) {
+  :where(html:has(.classic)) nav {
+    gap: 13px;
+    font-size: 14px;
+  }
+  :where(html:has(.classic)) .hero .actions .btn {
+    padding: 0 15px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  :where(html:has(.classic)) .hero .art {
+    right: -6%;
+  }
+  :where(html:has(.classic)) .hero .intro {
+    width: 61%;
+  }
+  :where(html:has(.classic)) .skill {
+    grid-template-columns: 20% 1fr 22%;
+  }
+}
+@media (max-width: 760px) {
+  :where(html:has(.classic)) .hero .intro {
+    width: 100%;
+  }
+  :where(html:has(.classic)) .hero h1 {
+    font-size: min(10.5vw, 68px);
+  }
+  :where(html:has(.classic)) .hero .art {
+    width: 100%;
+    right: 0;
+    height: min(70vw, 340px);
+  }
+  :where(html:has(.classic)) .skill {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 26px 0;
+  }
+  :where(html:has(.classic)) .skill a {
+    justify-self: start;
+  }
+  :where(html:has(.classic)) .hero .status {
+    font-size: 13px;
+  }
+  :where(html:has(.classic)) .actions {
+    gap: 9px;
+  }
+  :where(html:has(.classic)) .actions .btn {
+    font-size: 14px;
+    gap: 8px;
+    padding: 0 15px;
+    height: 48px;
+  }
+  :where(html:has(.classic)) .proof {
+    font-size: 13px;
+    max-width: 95%;
+  }
+  :where(html:has(.classic)) .hero .intro p {
+    max-width: 100%;
+  }
+  :where(html:has(.classic)) nav.open {
+    max-height: calc(100dvh - 68px);
+    overflow: auto;
+  }
+}
+@media (max-width: 410px) {
+  :where(html:has(.classic)) .actions .btn {
+    width: 100%;
+  }
+  :where(html:has(.classic)) .hero .status {
+    font-size: 12px;
+  }
+  :where(html:has(.classic)) .hero .role {
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(html:has(.classic)) .verbs em {
+    animation: none !important;
+    display: none;
+  }
+  :where(html:has(.classic)) .verbs em:first-child {
+    display: block;
+    opacity: 1;
+  }
+}
+
 .consent,
 .privacy {
   background: #111621;
@@ -455,143 +2100,40 @@ footer {
 .close {
   float: right;
 }
-dialog::backdrop {
-  background: #000a;
+
+.classic .consent {
+  z-index: 50;
 }
-@keyframes float {
-  50% {
-    transform: translateY(-14px) rotate(4deg);
-  }
+.classic .consent button,
+.classic .privacy button {
+  border: 1px solid #ffffff42;
+  border-radius: 24px;
 }
-@keyframes slide {
-  to {
-    transform: translateX(-100%);
-  }
+.classic .privacy {
+  margin: auto;
 }
-@keyframes up {
-  from {
-    opacity: 0;
-    transform: translateY(0.35em);
-  }
+.classic .privacy p,
+.classic .consent p {
+  line-height: 1.4;
 }
-@media (max-width: 1000px) {
-  .rail {
-    --cols: 2;
-  }
-  .intro p {
-    font-size: 16px;
-  }
-  .intro .btn {
-    padding: 11px 15px;
-  }
-  .hero {
-    grid-template-columns: 60% 40%;
-  }
-  .networks {
-    font-size: 17px;
-  }
+.classic .privacy .actions,
+.classic .consent .actions {
+  flex-wrap: wrap;
 }
-@media (max-width: 800px) {
-  .menu {
-    display: block;
-  }
-  nav {
-    display: none;
-  }
-  nav.open {
-    display: flex;
-    flex-direction: column;
-    position: absolute;
-    top: 75px;
-    left: 0;
-    width: 100%;
-    padding: 20px;
-    background: #10131a;
-    overflow: auto;
-    max-height: 80vh;
-  }
-  .hero,
-  .line,
-  .split {
-    display: block;
-  }
-  .hero {
-    padding: 45px 0 10px;
-    min-height: auto;
-  }
-  .hero h1,
-  .hero h2 {
-    font-size: min(10.35vw, 66px);
-  }
-  .orbit {
-    width: min(92%, 370px);
-    margin: 15px auto;
-  }
-  .block {
-    padding: 60px 0;
-  }
-  .line p,
-  .split form,
-  .split > div + div,
-  .skill h3 {
-    margin-top: 18px;
-  }
-  .skill a {
-    display: block;
-    text-align: left;
-    margin-top: 10px;
-  }
-  .networks {
-    justify-content: center;
-    gap: 18px;
-  }
-  .actions {
-    gap: 8px;
-  }
-  .by {
-    gap: 6px;
-  }
+.classic .privacyLink {
+  font-size: 12px;
 }
-@media (max-width: 660px) {
-  .rail {
-    --cols: 1;
-  }
-  .consent {
-    bottom: 8px;
-  }
-  .intro .eyebrow {
-    font-size: 11px;
-  }
-  .card {
-    padding: 20px;
-  }
-  .intro .btn {
-    font-size: 13px;
-  }
-  .filters button {
-    font-size: 13px;
-    padding: 8px 11px;
-  }
+.classic .detail img {
+  height: auto;
 }
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation: none !important;
-    scroll-behavior: auto !important;
-  }
-  .run[aria-hidden='true'],
-  .ticker div + div {
-    display: none;
-  }
-  .moving,
-  .ticker {
-    overflow: auto;
-  }
+.classic #inquiry input[hidden] {
+  display: none;
 }
-@media (min-width: 801px) {
-  .hero .intro {
-    min-width: 0;
-  }
-  .hero .intro p {
-    max-width: min(94%, 510px);
+.classic .belt {
+  --card: calc((100% - 32px) / 3);
+}
+@media (max-width: 699px) {
+  .classic .belt {
+    --card: 100%;
   }
 }
