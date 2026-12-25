@@ -15,16 +15,16 @@
   ],
   "hero": [
     {
-      "title": "I can help you",
-      "phrases": "restore your site.\nfix checkout.\nlaunch a store.\ncut manual work.",
-      "description": "I build online stores and automate the work after checkout, from invoices to follow-up emails. When a checkout fails or a site goes down, I check both the website and the server and test the fix as a customer.",
+      "title": "Muhammad Umar",
+      "phrases": "I build.\nI learn.\nI explore.\nI create.",
+      "description": "I'm a full-stack developer, Linux system administrator and BSIT student at Ghazi University. I enjoy building web applications, exploring new technologies and turning ideas into meaningful digital experiences.",
       "image": "/assets/orbit.png",
-      "status": "Available for work",
-      "button": "Tell me what you need",
+      "status": "Personal portfolio",
+      "button": "Get in touch",
       "url": "/#contact",
-      "secondary": "See my work",
-      "proof": "Busuyi Guitar · 158 tables imported, 335+ videos converted",
-      "link": "/work/legacy-server-recovery/",
+      "secondary": "View my work",
+      "proof": "50 projects · Explore my journey",
+      "link": "https://www.linkedin.com/in/muhammad-umar-machrani55/details/projects/",
       "id": "hero-0"
     }
   ],
